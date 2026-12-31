@@ -18,11 +18,11 @@ Read the [disclaimer](../DISCLAIMER.md) first. Use the photos and the model name
 | <img src="images/parts/branch-fuse.jpg" width="160" alt="Branch fuses"> | Branch fuses | In-line blade fuse holders | Protect the wires of each load |
 | <img src="images/parts/busbars.jpg" width="160" alt="Busbars"> | Busbars | One positive, one negative, with covers | Distribute the power to the loads |
 | <img src="images/parts/terminal-block.jpg" width="160" alt="Terminal block"> | Terminal block | **9-pole pluggable**, 3.81 mm pitch, panel mount, socket and plug (15EDGKM type) | Connects the case to the vehicle wiring; unplugs to remove the case |
-| <img src="images/parts/display-cables.jpg" width="160" alt="Display cables"> | Display cables | JST **1.25 mm** pitch, female, single head, 28 AWG, 150 mm: **4-pin** and **8-pin** | Plug into P1 (power) and P2 (GPIO signals) of the display board |
+| <img src="images/parts/display-cables.jpg" width="160" alt="Display cables"> | Display cables | JST **1.25 mm** pitch, female, single head, 28 AWG, 150 mm: two **4-pin** and one **8-pin** | 4-pin into P1 for power, using only 2 wires (red +5 V, black GND); 8-pin into P2 (GPIO signals); 4-pin into P3 (GND) |
 | <img src="images/parts/usb-cable.svg" width="160" alt="USB cable"> | USB cable | **USB-C** male to female extension, panel mount with two screws | Brings the USB port of the display to the outside of the case, for updates |
 | <img src="images/case-view-1.png" width="160" alt="Case"> | Case | [3D-printable case](../hardware/case/cybergaucho-case.stl) | Holds the display, the terminal block and the USB port |
 
-*The terminal block picture is a product photo of its seller, shown for reference only and not covered by the license of this project.*
+*The pictures of the display and of the terminal block are product photos of their sellers, shown for reference only and not covered by the license of this project.*
 
 You also need a flyback diode and wires sized for the current of each load.
 
