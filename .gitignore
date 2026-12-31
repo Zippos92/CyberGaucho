@@ -1,0 +1,14 @@
+# Personal configuration (contains the Bluetooth address of the battery)
+config.h
+
+# Build output
+build/
+*.bin
+*.elf
+*.map
+
+# Editor and operating system
+.vscode/
+.DS_Store
+Thumbs.db
+desktop.ini
