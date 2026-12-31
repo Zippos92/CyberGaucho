@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 220" font-family="Arial, sans-serif" text-anchor="middle">
+  <rect width="320" height="220" fill="#eee"/>
+  <path d="M92 118C92 20 232 20 232 104" fill="none" stroke="#222" stroke-width="9"/>
+  <rect x="214" y="98" width="36" height="52" rx="6" fill="#222"/>
+  <rect x="221" y="150" width="22" height="24" rx="3" fill="#bbb" stroke="#777"/>
+  <rect x="70" y="112" width="44" height="42" rx="5" fill="#222"/>
+  <rect x="38" y="150" width="108" height="30" rx="15" fill="#222"/>
+  <g fill="#eee"><circle cx="54" cy="165" r="6"/><circle cx="130" cy="165" r="6"/></g>
+  <rect x="74" y="158" width="36" height="14" rx="7" fill="#111" stroke="#bbb" stroke-width="3"/>
+  <g fill="#222" font-size="13"><text x="92" y="202">Female, panel mount</text><text x="244" y="202">Male, to display</text></g>
+</svg>

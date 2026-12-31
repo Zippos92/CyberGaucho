@@ -39,7 +39,9 @@ It was created for educational purposes only, on a modified Peg Perego Gaucho ri
 - ESP32-S3 with 16 MB of flash and 8 MB of OPI PSRAM
 - 320×480 touch display with AXS15231B controller (QSPI)
 - 12 V LiFePO4 battery with a compatible Bluetooth BMS, see below
-- Relays or drivers for the motor relay and the lights
+- Relay module for the lights and the motor relay
+- 12 V automotive relay for the motor
+- Key switch with built-in LED
 - [3D-printable case](hardware/case/cybergaucho-case.stl)
 
 | | |
@@ -68,6 +70,7 @@ The [installation guide](docs/installation.md) has every step, including the boa
 | Guide | Content |
 |---|---|
 | [Installation](docs/installation.md) | Requirements, configuration, upload, troubleshooting |
+| [Components](docs/components.md) | Parts used in the build and what to check before buying |
 | [Wiring](docs/wiring.md) | Pins and connections |
 | [User guide](docs/usage.md) | Pages, language, relay and LED behavior |
 | [Development](docs/development.md) | Code structure, adding languages and pages, releases |
